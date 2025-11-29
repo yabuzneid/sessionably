@@ -1,0 +1,22 @@
+{
+  "name": "Sessionably",
+  "short_name": "Sessionably",
+  "description": "HIPAA-compliant clinical documentation platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#00B4A6",
+  "theme_color": "#00B4A6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["healthcare", "medical", "productivity"],
+  "lang": "en-US",
+  "scope": "/",
+  "prefer_related_applications": false
+}
